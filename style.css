@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=McLaren&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=McLaren&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f2e9e2;
+  display: flex;
+  justify-content: center; /* vízszintesen */
+  align-items: center; /* függőlegesen */
+  min-height: 100vh; /* teljes képernyő magasság */
+}
+
+section {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.box img {
+  max-width: 320px;
+  height: 449px;
+  border-bottom-left-radius: 15px;
+  border-top-left-radius: 15px;
+}
+
+.text_section {
+  background-color: rgb(255, 255, 255);
+  width: 19rem;
+  height: 28rem;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.text_section h2 {
+  padding-left: 1rem;
+  margin-top: 2rem;
+  margin-left: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: rgb(124, 124, 124);
+  font-family: "Montserrat", sans-serif;
+}
+
+.text_section h1 {
+  font-family: "Fraunces", serif;
+  margin-left: 27px;
+  margin-block: 20px;
+
+  font-size: 2rem;
+  max-width: 240px;
+}
+
+.text_section h3 {
+  margin-left: 10px;
+  list-style: none;
+  margin-left: 30px;
+  width: 240px;
+  color: rgb(134, 134, 134);
+  font-size: 0.9rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: rgb(75, 129, 112);
+  margin-top: 1.5rem;
+  margin-left: 1rem;
+}
+
+.price p {
+  font-family: "Fraunces", serif;
+  margin-left: 20px;
+  color: rgb(75, 129, 112);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.old-price {
+  color: rgb(121, 121, 121);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+}
+
+.btn_section {
+  display: flex;
+}
+
+button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2rem;
+  color: rgb(255, 255, 255);
+  margin-top: 1.2rem;
+  margin-left: 2rem;
+  background-color: rgb(75, 129, 112);
+  width: 15rem;
+  height: 2.8rem;
+  border-radius: 10px;
+  border: 1px solid rgb(54, 94, 81);
+  cursor: pointer;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: rgb(52, 90, 78);
+}
+
+button img {
+  max-width: 20px;
+  max-height: 20px;
+}
+
+.btn_section span {
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/*MOBIL*/
+
+@media (max-width: 650px) {
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .text_section {
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-top-right-radius: 0px;
+  }
+
+  .box img {
+    width: 19rem;
+    height: 16rem;
+    border-bottom-left-radius: 0px;
+    border-top-right-radius: 15px;
+  }
+}
